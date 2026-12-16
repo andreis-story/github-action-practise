@@ -1,1 +1,1 @@
-# Github actions practise.Session for the Sessioned Season S4.
+# Github actions practise.Session for Season S4.
